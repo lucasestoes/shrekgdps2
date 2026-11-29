@@ -21,7 +21,12 @@
             "link": "https://youtu.be/2dINabC3cOs",
             "percent": 100,
             "hz": 120
-      }
-        
+      },
+            {
+            "user": "Nyx",
+            "link": "https://www.youtube.com/live/CrzFVvk9c7E?si=sL5MsgDFMDjpKvPb",
+            "percent": 100,
+            "hz": 120
+        }
     ]
 }
