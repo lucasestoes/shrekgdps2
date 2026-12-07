@@ -10,5 +10,11 @@
     "difficulty": "Easy Demon",
     "pplacement": "116",
     "records": [
+      {
+            "user": "nikole",
+            "link": "https://youtu.be/FOoeO2Hty6U",
+            "percent": 100,
+            "hz": 120
+        }
     ]
 }
