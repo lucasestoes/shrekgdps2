@@ -3,18 +3,14 @@
     "name": "sean 2",
     "author": "SFEXTI",
     "creators": [],
-    "verifier": "pengon",
-    "verification": "https://youtu.be/L7pXoVaVIF0?si=isWWbumwAa8iOjih",
+    "verifier": "nikole",
+    "verification": "https://youtu.be/xYm8wlBabjU",
     "password": "Locked with Password",
     "percentToQualify": 100,
     "difficulty": "Easy Demon",
     "pplacement": "14",
     "records": [
-      {
-            "user": "nikole",
-            "link": "https://youtu.be/0SKBHdyRlQo?si=-bIF3KAyK3HN2nVi",
-            "percent": 100,
-            "hz": 120
-        }
+      
+    
     ]
 }
