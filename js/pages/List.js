@@ -140,6 +140,9 @@ export default {
                     Reuploaded levels that are top 10 cannot be placed. However once a reuploaded level is theorized to be not top 10, then it can be placed. This is effective as of June 2nd 2025.
                     </p>
                     <p>
+                        Levels cannot be buffdated or receive updates that significantly alter the gameplay.
+                    </p>
+                    <p>
                     Records achieved on 2.1 are not allowed. Only records on 2.2 will be accepted.
                     </p>
                 </div>
