@@ -98,7 +98,7 @@ export default {
                         <p class="error" v-for="error of errors">{{ error }}</p>
                     </div>
                     <div class="og">
-                        <p class="type-label-md">Original List by <a href="https://google.com" target="_blank">TAK.com</a></p>
+                        <p class="type-label-md">Original List by <a href="https://sites.google.com/view/tak-land/home" target="_blank">TAK.com</a></p>
                     </div>
                     <template v-if="editors">
                         <h3>List Editors</h3>
@@ -113,7 +113,7 @@ export default {
                     <h3>Submission Requirements</h3>
     
                     <p>
-                       A list of allowed hacks/mods can be found here: <a href="https://google.com" target="_blank"><u>Spreadsheet</u></a>
+                       A list of allowed hacks/mods can be found here: <a href="https://docs.google.com/spreadsheets/d/1evE4nXATxRAQWu2Ajs54E6cVUqHBoSid8I7JauJnOzg/edit?gid=1745390460#gid=1745390460" target="_blank"><u>Spreadsheet</u></a>
                     </p>
                     <p>
                         Achieved the record without using hacks (however, any FPS is allowed)
