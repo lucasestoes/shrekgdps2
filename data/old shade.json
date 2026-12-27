@@ -10,5 +10,11 @@
     "difficulty": "Extreme Demon",
     "pplacement": "11",
     "records": [
+      {
+            "user": "nikole",
+            "link": "https://youtu.be/qBOiho-r4-Y",
+            "percent": 100,
+            "hz": 120
+        }
     ]
 }
