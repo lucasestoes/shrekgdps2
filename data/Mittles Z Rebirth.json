@@ -1,6 +1,5 @@
-
 {
-    "id": "2253",
+    "id": 2253,
     "name": "Mittles Z Rebirth",
     "author": "Nyx",
     "creators": [],
@@ -9,7 +8,13 @@
     "password": "Locked with Password",
     "percentToQualify": 51,
     "difficulty": "Extreme Demon",
-    "pplacement": "19",
+    "pplacement": "14",
     "records": [
+      {
+            "user": "nikole",
+            "link": "https://youtu.be/DxZ6pqk24cw",
+            "percent": 100,
+            "hz": 120
+        }
     ]
 }
