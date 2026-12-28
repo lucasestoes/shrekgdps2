@@ -10,5 +10,12 @@
     "difficulty": "Extreme Demon",
     "pplacement": "7",
     "records": [
+
+         {
+            "user": "Nyx",
+            "link": "https://youtu.be/KC5XcijABcQ",
+            "percent": 100,
+            "hz": 500
+        }
     ]
 }
