@@ -28,6 +28,13 @@
             "link": "https://www.youtube.com/watch?v=dhNpy25AfLM",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "Riku",
+            "link": "https://youtu.be/yoeArtKp7yQ",
+            "percent": 100,
+            "hz": 5758459,
+            "mobile": true
         }
     ]
 }
