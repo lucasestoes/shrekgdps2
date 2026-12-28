@@ -10,5 +10,11 @@
     "difficulty": "Easy Demon",
     "pplacement": "59",
     "records": [
+   {
+            "user": "Nyx",
+            "link": "https://youtube.com/live/RQNsLlGYkRw",
+            "percent": 100,
+            "hz": 120
+        }
     ]
 }
